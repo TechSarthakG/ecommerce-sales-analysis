@@ -1,3 +1,7 @@
+## Live Dashboard
+
+[Open Dashboard](https://ecommerce-sales-analysis-bmvc2kqum3xsdg3hzsj3k5.streamlit.app/)
+
 # E-commerce Sales Analysis in SQL
 
 An end-to-end analysis of the Olist Brazilian E-Commerce dataset using PostgreSQL and a Streamlit dashboard.
