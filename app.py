@@ -6,7 +6,7 @@ import streamlit as st
 
 st.set_page_config(page_title="E-commerce Sales Analysis", page_icon="🛒", layout="wide")
 
-data_dir = Path(__file__).parent / "data" / "dashboard"
+data_dir = Path(__file__).parent
 summary = pd.read_csv(data_dir / "sales_summary.csv").iloc[0]
 monthly = pd.read_csv(data_dir / "monthly_sales.csv")
 categories = pd.read_csv(data_dir / "category_sales.csv")
@@ -45,3 +45,4 @@ col1, col2, col3 = st.columns(3)
 col1.metric("Average delivery days", f"{delivery['average_delivery_days']:.2f}")
 col2.metric("On-time rate", f"{on_time_rate:.2f}%")
 col3.metric("Late orders", f"{int(delivery['late_orders']):,}")
+

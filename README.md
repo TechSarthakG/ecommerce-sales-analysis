@@ -8,12 +8,12 @@ Source: [Olist Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datas
 
 ## Workflow
 
-1. Create raw tables with `sql/01_create_raw_tables.sql` and import the source CSVs with psql `\copy`.
-2. Profile the data with `sql/02_profile_raw_data.sql`.
-3. Create clean tables with `sql/03_create_clean_tables.sql`.
-4. Compare row counts with `sql/04_validate_clean_tables.sql`.
-5. Analyze sales with `sql/05_sales_analysis.sql`.
-6. Explore the dashboard using the exported summaries in `data/dashboard/`.
+1. Create raw tables with `01_create_raw_tables.sql` and import the source CSVs with psql `\copy`.
+2. Profile the data with `02_profile_raw_data.sql`.
+3. Create clean tables with `03_create_clean_tables.sql`.
+4. Compare row counts with `04_validate_clean_tables.sql`.
+5. Analyze sales with `05_sales_analysis.sql`.
+6. Explore the dashboard using the exported summaries in the CSV files at the repository root.
 
 ## Key results
 
@@ -41,3 +41,4 @@ python -m streamlit run app.py
 ## Limitations
 
 Sales use item prices for delivered orders. Freight is reported separately. The dashboard uses saved SQL summaries. The dataset represents historical marketplace activity.
+
